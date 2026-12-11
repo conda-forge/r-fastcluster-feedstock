@@ -3,7 +3,7 @@
 
 package:
   name: r-fastcluster
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: fc214913eb804d05af7fdce53be30632220859203b6bb227be85b8a451b363fb
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
